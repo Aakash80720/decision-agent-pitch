@@ -19,8 +19,7 @@ The first run takes under a minute longer, because it makes the small versions o
 
 1. Point your domain's A record at the server, and open ports 80 and 443.
 2. Install Docker on the server and clone this repository.
-3. Set `VITE_SITE_URL` in `.env` to your address.
-4. Run:
+3. In the repository's folder, run:
 
 ```
 DOMAIN=your-domain.com docker compose -f deploy/compose.yml up -d --build

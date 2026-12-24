@@ -4,6 +4,9 @@ WORKDIR /site
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
+# The address used in link previews. It wins over the one in .env.
+ARG DOMAIN
+ENV VITE_SITE_URL=https://$DOMAIN
 RUN npm run build
 
 FROM caddy:2-alpine

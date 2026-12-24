@@ -3,6 +3,8 @@ services:
     build:
       context: ..
       dockerfile: deploy/Dockerfile
+      args:
+        DOMAIN: ${DOMAIN:?Set DOMAIN to your domain name}
     restart: unless-stopped
     environment:
       DOMAIN: ${DOMAIN:?Set DOMAIN to your domain name}
