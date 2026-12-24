@@ -1,6 +1,6 @@
 # Business Crafter site
 
-The pitch site for Business Crafter (working name). One desk changes from a messy morning to a finished evening as you scroll, and the details follow as a stack of folders. It is a static site: HTML, CSS and plain JavaScript, built with Vite.
+The pitch site for Business Crafter (working name): you have the business, we have the setup. One desk changes from a messy morning to a finished evening as you scroll, and the details follow as a stack of folders. It is a static site: HTML, CSS and plain JavaScript, built with Vite.
 
 ## Run it
 
@@ -46,7 +46,8 @@ Caddy gets the HTTPS certificate by itself and renews it. Run the same command a
 - Cyan is what we build, mountain blue is the customer's business, and amber is only for the customer's own decisions.
 - One movement at a time, and only when it explains something.
 - Nadi Electrical Works and its messages are invented. Keep the label that says so.
-- Update the footer after the demo planned for 2 January 2027.
+- No promised number of days and no prices. The work is priced on its value to each customer.
+- Update the footer when the first agent leaves its pilot.
 
 ## Credits
 

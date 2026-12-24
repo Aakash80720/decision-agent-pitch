@@ -32,19 +32,19 @@ function label(shotId, text, x, y, stem, at, yours) {
 
 // 1. The table in the morning
 shot('#s1', 0, 7, { fade: 0.9 });
-caption('Every business runs on what its people know.', 0.8, 3.9);
-caption('Most of it is lying on a table somewhere.', 4, 7);
+caption('You have the business.', 0.8, 3.9);
+caption('And a head full of what it needs.', 4, 7);
 
 // 2. Understand
 shot('#s2', 6.9, 13);
-caption('First, we understand how you work.', 7.9, 13.1);
+caption('We study how you work.', 7.9, 13.1);
 label('#s2', 'What comes in', 0.53, 0.50, 120, 9);
 label('#s2', 'Who handles it', 0.75, 0.53, 150, 9.6);
 label('#s2', 'What only you decide', 0.44, 0.61, 160, 10.2, true);
 
 // 3. Fit the blocks
 shot('#s3', 13, 20);
-caption('Then we fit blocks we have already built.', 14, 20.1);
+caption('Then we fit the setup we already have.', 14, 20.1);
 label('#s3', 'Connect', 0.366, 0.545, 90, 15);
 label('#s3', 'Knowledge', 0.452, 0.44, 90, 15.4);
 label('#s3', 'Decide', 0.56, 0.60, 240, 15.8);
@@ -100,13 +100,13 @@ STORY.forEach(([message, line], i) => {
   if (i < STORY.length - 1) film.to(words, { opacity: 0, duration: 0.3 }, at + 3.2);
 });
 
-// 5. Five working days
+// 5. How we work
 shot('#s5', 31.4, 35.4, { fade: 0.8 });
 film.fromTo('#s5 li', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.28, ease: 'power2.out' }, 32);
 
 // 6. Evening
 shot('#s6', 35.6, 43);
-caption('And it runs your way.', 36.8, 39.6);
+caption('We work for you.', 36.8, 39.6);
 film.fromTo('#end', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out' }, 39.8);
 
 export const LENGTH = 43;

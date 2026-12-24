@@ -3,8 +3,8 @@
 // at: place on the floor plan. size: width, depth, height. home: where a block waits when it is not needed.
 export const BLOCKS = {
   connect: { name: 'Connect', does: 'Brings in your past email and documents.', colour: '#1f4f7d', at: [0, 0], size: [1.2, 1.2, 1.5], home: [-1.5, 0] },
-  know: { name: 'Knowledge', does: 'Keeps approved answers, each with its source.', colour: '#3f86b5', at: [1.2, 0], size: [1.2, 1.2, 2.2], home: [0, -1.6] },
-  check: { name: 'Check', does: 'Tests every change against your past work.', colour: '#a9c6d8', at: [2.4, 0], size: [1.1, 1.2, 1], home: [1.6, -.4] },
+  know: { name: 'Knowledge', does: 'Approved answers with their source. Learns from corrections.', colour: '#3f86b5', at: [1.2, 0], size: [1.2, 1.2, 2.2], home: [0, -1.6] },
+  check: { name: 'Check', does: 'Scores the agent on your past work.', colour: '#a9c6d8', at: [2.4, 0], size: [1.1, 1.2, 1], home: [1.6, -.4] },
   decide: { name: 'Decide', does: 'Answers, hands over, or asks you.', colour: '#17b3d0', at: [0, 1.2], size: [2.1, 1.1, .8], home: [-.9, 1.5] },
   review: { name: 'Your say', does: 'One page where your people correct and approve.', colour: '#f2a62b', at: [2.1, 1.2], size: [1.1, 1.1, 1.2], home: [1.3, 1.4] }
 };
