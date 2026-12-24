@@ -1,0 +1,28 @@
+/* Cyan is what we build. Mountain blue is the business it stands on. Amber is only ever the customer's own decision. */
+@font-face { font-family: Nunito; src: url('../fonts/nunito-latin-wght-normal.woff2') format('woff2'); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: 'Geist Mono'; src: url('../fonts/geist-mono-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --cyan: #007896;
+  --bright: #17b3d0;
+  --glow: #6fe6f9;
+  --rock: #1c4a75;
+  --night: #0b2238;
+  --mist: #f3f9fc;
+  --ink: #12304a;
+  --soft: #41607a;
+  --amber: #f2a62b;
+
+  --sans: Nunito, system-ui, sans-serif;
+  --mono: 'Geist Mono', ui-monospace, monospace;
+
+  --pad: clamp(20px, 4.4vw, 72px);
+  --bar: 72px;
+  --tab: 46px;
+  --stick: 72px; /* where a folder stops: just under the header. Read by folders.js, so keep it in px. */
+  --round: 22px;
+}
+
+@media (max-width: 700px) {
+  :root { --bar: 60px; --stick: 60px; --tab: 40px; --round: 18px; }
+}

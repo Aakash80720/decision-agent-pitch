@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>%VITE_BRAND%: we build what your business needs</title>
+  <meta name="description" content="We learn how your business works, find where the work gets stuck, and fix it with building blocks we already have.">
+  <meta name="theme-color" content="#0b2238">
+  <link rel="canonical" href="%VITE_SITE_URL%/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="%VITE_BRAND%">
+  <meta property="og:description" content="Tell us how you work. We craft what you need.">
+  <meta property="og:image" content="%VITE_SITE_URL%/share.jpg">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/src/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#needs">Skip to what we do</a>
+
+  <!-- One desk, four moments. The first photo is in the page so it shows at once; main.js adds the other three. -->
+  <div class="stage" id="stage" aria-hidden="true">
+    <picture class="scene">
+      <source type="image/avif" media="(max-aspect-ratio: 4/5)" sizes="100vw"
+        srcset="/src/media/scene-1-morning-tall-720.avif 720w, /src/media/scene-1-morning-tall-1080.avif 1080w">
+      <source type="image/webp" media="(max-aspect-ratio: 4/5)" sizes="100vw"
+        srcset="/src/media/scene-1-morning-tall-720.webp 720w, /src/media/scene-1-morning-tall-1080.webp 1080w">
+      <source type="image/avif" sizes="100vw"
+        srcset="/src/media/scene-1-morning-wide-1280.avif 1280w, /src/media/scene-1-morning-wide-1920.avif 1920w, /src/media/scene-1-morning-wide-2560.avif 2560w">
+      <img alt="" fetchpriority="high" sizes="100vw" src="/src/media/scene-1-morning-wide-1920.webp"
+        srcset="/src/media/scene-1-morning-wide-1280.webp 1280w, /src/media/scene-1-morning-wide-1920.webp 1920w, /src/media/scene-1-morning-wide-2560.webp 2560w">
+    </picture>
+  </div>
+
+  <header class="bar">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 32 28" aria-hidden="true"><path d="M1 5a3 3 0 0 1 3-3h7l3 4h14a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3z" fill="#5fe3f8"/><path d="M7 21v-8h6v8zM14 21V11h6v10z" fill="#0b2238"/><path d="M21 21v-5h5v5z" fill="#f2a62b"/></svg>
+      %VITE_BRAND%
+    </a>
+    <nav aria-label="Main">
+      <a class="button ghost" href="#needs">What we do</a>
+      <a class="button" href="#talk">Talk to us</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="story" aria-label="How we work">
+      <div class="moment" data-moment>
+        <div class="caption">
+          <h1><span>Tell us how you work.</span> <em>We craft what you need.</em></h1>
+          <p>We learn how your business runs, find where the work gets stuck, and fix it with building blocks we already have.</p>
+          <p class="actions">
+            <a class="button big" href="#needs">See what we do</a>
+            <button class="button big ghost" type="button" data-film hidden>Watch the film</button>
+          </p>
+        </div>
+      </div>
+      <div class="moment" data-moment>
+        <div class="caption">
+          <h2>Today, it is all on the table</h2>
+          <p>Letters, drawings, messages, notes. The answers are in there, but only one or two people know where to look.</p>
+        </div>
+      </div>
+      <div class="moment" data-moment data-scene="1">
+        <div class="caption">
+          <h2>First, we understand it</h2>
+          <p>We go through real work with you: what comes in, who handles it, and what only you can decide.</p>
+        </div>
+      </div>
+      <div class="moment" data-moment data-scene="2">
+        <div class="caption">
+          <h2>Then we fit the blocks</h2>
+          <p>Much of what you need is already built. We fit the blocks to your work, so your work does not have to change to fit them.</p>
+        </div>
+      </div>
+      <div class="moment" data-moment data-scene="3">
+        <div class="caption">
+          <h2>And it runs your way</h2>
+          <p>Your people carry on as they know how. The amber block is the part that always stays with you: the decisions.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="folders" id="folders">
+      <span class="mark" id="needs"></span>
+      <section class="folder needs" data-folder style="--i:0">
+        <a class="tab" href="#needs">What we do</a>
+        <div class="sheet">
+          <h2 data-title>Start with the problem, not the software</h2>
+          <p class="lead">We work out what is blocking your team, then solve it with blocks we have already built. Pick a problem to see which blocks fit it.</p>
+          <div class="needs-grid">
+            <fieldset id="need-list">
+              <legend>What keeps getting stuck?</legend>
+            </fieldset>
+            <div class="build" id="build" aria-hidden="true"></div>
+            <ul class="blocks" id="block-list" aria-live="polite"></ul>
+          </div>
+        </div>
+      </section>
+
+      <span class="mark" id="pilot"></span>
+      <section class="folder pilot" data-folder style="--i:1">
+        <a class="tab" href="#pilot">First build</a>
+        <div class="sheet">
+          <h2 data-title>Our first build: the decision agent</h2>
+          <p class="lead">For electrical and building design firms. It reads client and vendor email and puts each message in the right folder. Your people write or approve every reply.</p>
+          <div class="sorter" id="sorter">
+            <div class="desk">
+              <p class="count" id="sort-count"></p>
+              <article class="paper" id="paper"></article>
+              <button class="button big" type="button" id="sort">Sort this message</button>
+            </div>
+            <div class="boxes" id="boxes"></div>
+            <div class="reason" id="reason" aria-live="polite"></div>
+          </div>
+          <p class="fine">Scripted examples from Nadi Electrical Works, a company we invented. They show how the agent is meant to behave and are not live AI output.</p>
+        </div>
+      </section>
+
+      <span class="mark" id="start"></span>
+      <section class="folder start" data-folder style="--i:2">
+        <a class="tab" href="#start">Five days</a>
+        <div class="sheet">
+          <h2 data-title>In your office in about five working days</h2>
+          <ol class="days">
+            <li><b>1</b><h3>Connect</h3><p>We install it in your office or cloud account and connect your past email and documents.</p></li>
+            <li><b>2</b><h3>Learn</h3><p>It drafts what it has learned from them and shows you what is missing.</p></li>
+            <li class="yours"><b>3</b><h3>You approve</h3><p>You check that knowledge, set your rules and say who handles what.</p></li>
+            <li><b>4</b><h3>Test</h3><p>It sorts past emails it has not seen. We go through the mistakes with you and fix them.</p></li>
+            <li><b>5</b><h3>Start</h3><p>Your team begins with suggestions only, and gets a weekly report on what it got wrong.</p></li>
+          </ol>
+          <p class="fine">This is our plan for the first installs. Allow up to ten days if sign-ins or documents arrive late.</p>
+        </div>
+      </section>
+
+      <span class="mark" id="data"></span>
+      <section class="folder data" data-folder style="--i:3">
+        <a class="tab" href="#data">Your data</a>
+        <div class="sheet">
+          <h2 data-title>What stays, what goes out, and what it will not do</h2>
+          <div class="three">
+            <div><h3>Stays with you</h3><p>Past emails, approved knowledge, your rules, every decision and every correction.</p></div>
+            <div><h3>Goes out to be read</h3><p>The text of each message goes to Google’s paid Gemini service, which makes the decision and drafts the reply.</p><p>A version that keeps everything on your own machine is planned next.</p></div>
+            <div><h3>Will not do</h3><ul><li>Send a reply by itself</li><li>Agree a price or move money</li><li>Judge a drawing or read a PDF</li><li>Read WhatsApp. It starts with email.</li></ul></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="close" id="talk">
+      <div class="caption">
+        <h2>What does your business need?</h2>
+        <p>Tell us what keeps getting stuck. We will show you which blocks fit it.</p>
+        <p class="actions"><a class="button big" id="contact" hidden>Talk to us</a></p>
+      </div>
+      <footer>
+        <p>%VITE_BRAND%. The decision agent is in its pilot, with a working demo on an invented company planned for 2 January 2027.</p>
+      </footer>
+    </section>
+  </main>
+
+  <dialog id="film" aria-label="Film">
+    <button class="button" type="button" data-close>Close</button>
+    <video controls playsinline preload="none"></video>
+  </dialog>
+</body>
+</html>

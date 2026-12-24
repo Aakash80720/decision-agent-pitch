@@ -1,0 +1,53 @@
+# Business Crafter site
+
+The pitch site for Business Crafter (working name). One desk changes from a messy morning to a finished evening as you scroll, and the details follow as a stack of folders. It is a static site: HTML, CSS and plain JavaScript, built with Vite.
+
+## Run it
+
+You need Node 22.12 or later.
+
+```
+npm install
+npm run dev       # work on it at http://localhost:5173
+npm run build     # finished site in dist/
+npm run preview   # check the finished site
+```
+
+The first run takes under a minute longer, because it makes the small versions of the photos.
+
+## Put it on a VPS
+
+1. Point your domain's A record at the server, and open ports 80 and 443.
+2. Install Docker on the server and clone this repository.
+3. Set `VITE_SITE_URL` in `.env` to your address.
+4. Run:
+
+```
+DOMAIN=your-domain.com docker compose -f deploy/compose.yml up -d --build
+```
+
+Caddy gets the HTTPS certificate by itself and renews it. Run the same command again after each `git pull`.
+
+## Where things are
+
+| Path | What it holds |
+| --- | --- |
+| `.env` | Name, address, contact and film link. Change the name here and it changes everywhere |
+| `index.html` | All page text |
+| `src/content/content.js` | Blocks, problems and sample messages |
+| `src/modules/` | One file per part: story, folders, needs, sorter, film |
+| `src/styles/` | One file per part. Colours and fonts are in `tokens.css` |
+| `media-src/` | Master photos. `npm run media` turns them into small AVIF and WebP files |
+| `film/` | The film, drawn as a web page and turned into MP4 with `npm run film` (needs ffmpeg and Chrome) |
+| `deploy/` | Dockerfile, Caddy settings and compose file |
+
+## Rules for changes
+
+- Cyan is what we build, mountain blue is the customer's business, and amber is only for the customer's own decisions.
+- One movement at a time, and only when it explains something.
+- Nadi Electrical Works and its messages are invented. Keep the label that says so.
+- Update the footer after the demo planned for 2 January 2027.
+
+## Credits
+
+[GSAP](https://gsap.com/standard-license) (standard no-charge licence), [Lenis](https://github.com/darkroomengineering/lenis) (MIT), Nunito and Geist Mono (SIL Open Font License). The photos were made with Higgsfield.
