@@ -83,4 +83,10 @@ export async function startStory() {
       })
     });
   }
+
+  // The levels rise once, one after the other.
+  gsap.from('#stairs li', {
+    y: 40, opacity: 0, duration: 0.5, ease: 'power2.out', stagger: 0.12, clearProps: 'transform,opacity',
+    scrollTrigger: { trigger: '#stairs', start: 'top 80%', once: true }
+  });
 }

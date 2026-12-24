@@ -25,11 +25,12 @@ export function startSorter() {
   const count = document.getElementById('sort-count');
   const boxes = {};
 
-  for (const [id, name] of Object.entries(FOLDERS)) {
+  for (const [id, { name, levels }] of Object.entries(FOLDERS)) {
     const box = document.createElement('div');
     box.className = `box ${id}`;
-    box.innerHTML = '<div class="back"></div><div class="slot"></div><div class="front"><b></b><span>0</span></div>';
+    box.innerHTML = '<div class="back"></div><div class="slot"></div><div class="front"><b></b><i></i><span>0</span></div>';
     box.querySelector('b').textContent = name;
+    box.querySelector('i').textContent = levels;
     document.getElementById('boxes').append(box);
     boxes[id] = { box, slot: box.querySelector('.slot'), front: box.querySelector('.front'), total: box.querySelector('span'), n: 0 };
   }
@@ -59,7 +60,7 @@ export function startSorter() {
     const done = () => {
       target.total.textContent = ++target.n;
       reason.innerHTML = '<b></b><span></span>';
-      reason.firstChild.textContent = FOLDERS[message.goes];
+      reason.firstChild.textContent = `${message.level}. ${FOLDERS[message.goes].name}`;
       reason.lastChild.textContent = message.why;
       reason.className = `reason ${message.goes}`;
       at = (at + 1) % MESSAGES.length;

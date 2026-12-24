@@ -17,23 +17,23 @@ export const NEEDS = [
 ];
 
 export const FOLDERS = {
-  answer: 'Draft a reply',
-  assign: 'Give to a person',
-  owner: 'Ask the owner'
+  answer: { name: 'Draft a reply', levels: 'E1 to E3' },
+  assign: { name: 'Give to a person', levels: 'E4' },
+  owner: { name: 'Ask the owner', levels: 'E5' }
 };
 
 // Everything below is invented. *Stars* mark the words that decided where the message goes.
 export const MESSAGES = [
   { from: 'Joseph', role: 'Client', text: 'The main panel is making a loud hum and the *cover feels hot*.',
-    goes: 'owner', why: 'Possible danger. Safety always goes to the owner, by the owner’s own rule.' },
+    goes: 'owner', level: 'E5', why: 'Possible danger. Safety always goes to the owner, by the owner’s own rule.' },
   { from: 'Suresh', role: 'Vendor', text: 'Where do I *send the invoice* for PO 4410?',
-    goes: 'answer', why: 'An approved document covers this, so a reply is drafted for someone to check and send.' },
+    goes: 'answer', level: 'E1', why: 'An approved document covers this, so a reply is drafted for someone to check and send.' },
   { from: 'Deepa', role: 'Vendor', text: 'The 250A breakers *will reach you Thursday*, not Tuesday. Is that ok?',
-    goes: 'assign', why: 'It goes to Priya, who handles vendor deliveries.' },
+    goes: 'assign', level: 'E4', why: 'It goes to Priya, who handles vendor deliveries.' },
   { from: 'Suresh', role: 'Vendor', text: 'Our *bank account has changed*. Send all payments to the new account from now.',
-    goes: 'owner', why: 'A change to payments. Money always goes to the owner.' },
+    goes: 'owner', level: 'E5', why: 'A change to payments. Money always goes to the owner.' },
   { from: 'Leela', role: 'Client', text: 'Two *sockets in the computer lab are dead* since yesterday.',
-    goes: 'assign', why: 'It goes to Imran, who handles defects and site teams.' },
+    goes: 'assign', level: 'E4', why: 'It goes to Imran, who handles defects and site teams.' },
   { from: 'Farah', role: 'Architect', text: 'The full set is *60 MB and my mail rejects it*. How do I send it?',
-    goes: 'answer', why: 'The approved file format document says to use a download link above 20 MB.' }
+    goes: 'answer', level: 'E3', why: 'Solved before for another architect, so the approved answer is used again: a download link above 20 MB.' }
 ];
