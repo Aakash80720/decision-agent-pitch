@@ -65,10 +65,10 @@ const paperwork = (id, start, end) => film
   .to(id, { autoAlpha: 0, duration: 0.9, ease: 'sine.inOut' }, end);
 paperwork('#build', 22.6, 34);
 const boxes = {};
-for (const [id, { name, levels }] of Object.entries(FOLDERS)) {
+for (const [id, name] of Object.entries(FOLDERS)) {
   const box = document.createElement('div');
   box.className = `box ${id}`;
-  box.innerHTML = `<div class="back"></div><div class="slot"></div><div class="front"><b>${name}</b><i>${levels}</i><span>0</span></div>`;
+  box.innerHTML = `<div class="back"></div><div class="slot"></div><div class="front"><b>${name}</b><span>0</span></div>`;
   $('#build .boxes').append(box);
   boxes[id] = box;
 }
@@ -84,7 +84,7 @@ function paper(message) {
 }
 const STORY = [
   [MESSAGES[1], 'A known question gets a drafted reply.'],
-  [MESSAGES[2], 'Work goes to the person who handles it.'],
+  [MESSAGES[2], 'Other work goes to the team you choose.'],
   [MESSAGES[0], 'Anything serious goes straight to the owner.']
 ];
 await document.fonts.ready;

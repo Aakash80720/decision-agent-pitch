@@ -29,7 +29,6 @@ body { overflow: hidden; background: #000; }
 #build .front b { font-size: 31px; }
 #build .front span { font-size: 70px; }
 #build .lines p { position: absolute; left: 706px; bottom: 150px; font-size: 44px; font-weight: 800; opacity: 0; }
-#build .front i { font-size: 22px; margin-top: 10px; }
 #levels ol { position: absolute; inset: auto 96px 110px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 22px; align-items: end; font-size: 38px; line-height: 1.15; font-weight: 800; }
 #levels li { position: relative; padding: 34px 30px; height: 250px; background: var(--fill); color: var(--on, var(--night)); border-radius: 0 20px 20px 20px; --fill: #bfe9f2; }
 #levels li:nth-child(2) { height: 320px; }
@@ -45,4 +44,4 @@ body { overflow: hidden; background: #000; }
 #end svg { width: 110px; grid-row: 1 / 3; }
 #end b { font-size: 76px; font-weight: 800; line-height: 1; letter-spacing: -.028em; }
 #end span { font-size: 34px; color: var(--glow); margin-top: 12px; }
-#build .lead { font-size: 34px; margin-top: 14px; }
+.paperwork .lead { font-size: 34px; margin-top: 14px; }
